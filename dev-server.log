@@ -1,0 +1,18 @@
+
+> bisaexcel@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ○ Compiling /test-excel/[testSlug] ...
+ ✓ Compiled /test-excel/[testSlug] in 4.6s (841 modules)
+ GET /belajar 200 in 5258ms
+ GET /test-excel/test-rumus-dasar 200 in 5632ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1564ms (767 modules)
+ GET /_next/static/webpack/845fb4a99c5f6aaa.webpack.hot-update.json 404 in 1907ms
+ GET / 200 in 371ms

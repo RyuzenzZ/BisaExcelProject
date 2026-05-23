@@ -1,0 +1,17 @@
+Baca AGENTS.md di root project sebelum mengerjakan apapun.
+
+Project: BisaExcel.com — platform LMS Excel berbahasa Indonesia.
+Semua konvensi, schema, stack, dan aturan ada di AGENTS.md.
+
+Sesi ini saya ingin:
+[ ] Tambah fitur baru
+[ ] Update/ubah fitur yang sudah ada
+[ ] Atasi error / bug
+[ ] Refactor / optimasi
+[ ] Lainnya: ___
+
+Detail:
+[JELASKAN DI SINI — fitur apa, modul mana, atau paste error-nya]
+
+Kode yang relevan (jika ada):
+[PASTE KODE / PESAN ERROR DI SINI]
